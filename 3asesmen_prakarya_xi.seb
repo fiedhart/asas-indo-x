@@ -10,7 +10,7 @@
 			<key>active</key>
 			<true/>
 			<key>expression</key>
-			<string>https://docs.google.com/forms/d/e/1FAIpQLSeH4O22V3Q4GIEMNr172QZEsFhJuQXNaWJpO_cBSzd5YCUzGg*</string>
+			<string>https://docs.google.com/forms/d/e/1FAIpQLSeIgG0P08PqbZLFcz_vvGCXogjmZWlw8fXQucg-zepyZl0KRw*</string>
 			<key>regex</key>
 			<false/>
 		</dict>
@@ -168,6 +168,6 @@
 	<key>showTime</key>
 	<false/>
 	<key>startURL</key>
-	<string>https://docs.google.com/forms/d/e/1FAIpQLSeH4O22V3Q4GIEMNr172QZEsFhJuQXNaWJpO_cBSzd5YCUzGg/viewform</string>
+	<string>https://docs.google.com/forms/d/e/1FAIpQLSeIgG0P08PqbZLFcz_vvGCXogjmZWlw8fXQucg-zepyZl0KRw/viewform</string>
 </dict>
 </plist>
